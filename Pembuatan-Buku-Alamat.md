@@ -1,1 +1,0 @@
-sebelumnya catatan ini bersumber atau bereferensi dari dosen saya dengan link http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#18
