@@ -54,19 +54,9 @@ pada code diatas kita membuat atribut Textarea yaitu membuat sebuah kontrol inpu
 
 kemudian kita menambahkan Atribut Checkbox yaitu atribut yang dapat diceklis oleh user, seperti gambar dibawah ini;
 
+
 ![16](https://user-images.githubusercontent.com/62331636/84595793-72a08b80-ae8c-11ea-812b-5e2eb7f95373.png)
 
 gambar diatas penggunaan atribut Checkbox pada form yang telah kita buat. codenya sebagai berikut;
-
-![17](https://user-images.githubusercontent.com/62331636/84595794-77fdd600-ae8c-11ea-91a8-d9779abe98be.png)
-
-kemudian tampilan pada Form yang kita sudah buat adalah;
-
-![18](https://user-images.githubusercontent.com/62331636/84595801-7df3b700-ae8c-11ea-9238-909421c4301d.png)
-
-Kemudian buatlah file php dengan nama mhs.php untuk menangani input tadi sehingga menghasilkan tampilan seperti berikut;
-
-![19](https://user-images.githubusercontent.com/62331636/84595806-83e99800-ae8c-11ea-8bbc-2e37f3d87562.png)
-
-![20](https://user-images.githubusercontent.com/62331636/84595809-89df7900-ae8c-11ea-8993-0c9588fa5720.PNG)
+![123](https://user-images.githubusercontent.com/62331636/84596493-b2697200-ae90-11ea-92af-0209d0f703c3.png)
 
