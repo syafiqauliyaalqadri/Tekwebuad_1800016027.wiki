@@ -12,8 +12,8 @@
 3. Untuk menginstal angular ketikan npm install -g @angular/cli
 
 
+![77496885-40d9d480-6e09-11ea-9dce-5b977373a5e8](https://user-images.githubusercontent.com/62331636/87843220-5ce81100-c8e5-11ea-818c-f454187538d2.png)
 
-<img width="960" alt="1" src="https://user-images.githubusercontent.com/62331636/87842914-c0bd0a80-c8e2-11ea-8b9b-0d93a0f906d3.png">
 
 
 Setelah selesai instalasinya pada cmd akan terlihat seperti berikut
