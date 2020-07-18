@@ -5,18 +5,19 @@ Oke, let’s get started…
 
 ## Membuat halaman user CRUD
 ### 1. Membuat fungsi untuk menampilkan data
-Kita akan membuat fungsi untuk menampilkan data yang ada di database. Kita buka model M_user kemudian tambahkan fungsi get_user berikut.
+Kita akan membuat fungsi untuk menampilkan data yang ada di database. Kita buka model **M_user** kemudian tambahkan fungsi **get_user** berikut.
+
 ![1](https://user-images.githubusercontent.com/62331636/87844334-d20c1400-c8ee-11ea-9f82-b27fe273c47b.jpg)
 
 ### 2. Membuat controller user
-Selanjutnya kita buat controller untuk menampilkan viewnya, buat dengan nama User, kemudian tambahkan kode berikut ini.
+Selanjutnya kita buat controller untuk menampilkan viewnya, buat dengan nama **User**, kemudian tambahkan kode berikut ini.
 
 ![2](https://user-images.githubusercontent.com/62331636/87844335-d3d5d780-c8ee-11ea-9bd9-d740063a1347.jpg)
 
-Kode diatas berfungsi untuk menampilkan data yang sudah kita buat di database ke dalam view user_view yang akan kita buat. Kita juga bisa membawa data ke dalam view tersebut dengan memasukkan parameter $data, kemudian user akan menjadi variabel baru atau data baru yang bisa kita tambahkan di dalam view tersebut.
+Kode diatas berfungsi untuk menampilkan data yang sudah kita buat di database ke dalam view **user_view** yang akan kita buat. Kita juga bisa membawa data ke dalam view tersebut dengan memasukkan parameter **$data**, kemudian **user** akan menjadi variabel baru atau data baru yang bisa kita tambahkan di dalam view tersebut.
 
 ### 3. Membuat halaman user view
-Sekarang kita akan membuat halaman untuk menampilkan datanya, di folder Views buat file dengan nama user_view kemudian tambahkan kode berikut.
+Sekarang kita akan membuat halaman untuk menampilkan datanya, di folder **Views** buat file dengan nama **user_view** kemudian tambahkan kode berikut.
 
 ![3](https://user-images.githubusercontent.com/62331636/87844338-d59f9b00-c8ee-11ea-8300-c1ef504e18f7.jpg)
 ![4](https://user-images.githubusercontent.com/62331636/87844340-d7695e80-c8ee-11ea-9ee7-5977c2ea4de8.jpg)
