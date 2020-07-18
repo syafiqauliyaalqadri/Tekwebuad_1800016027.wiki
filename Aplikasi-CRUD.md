@@ -22,9 +22,9 @@ Sekarang kita akan membuat halaman untuk menampilkan datanya, di folder **Views*
 ![3](https://user-images.githubusercontent.com/62331636/87844338-d59f9b00-c8ee-11ea-8300-c1ef504e18f7.jpg)
 ![4](https://user-images.githubusercontent.com/62331636/87844340-d7695e80-c8ee-11ea-9ee7-5977c2ea4de8.jpg)
 
-Kita menggunakan html untuk membuat viewnya. Pada kode diatas menggunakan framework bootstrap untuk menyusun halaman tersebut supaya lebih rapi. Lalu kita juga sudah menambahkan tombol / button tambah data, edit, delete, dan juga logout. Kemudian kita juga menambahkan fungsi pada kode javascriptnya untuk memunculkan dialog konfirmasi apabila tombol hapus di klik.
+Kita menggunakan html untuk membuat viewnya. Pada kode diatas menggunakan framework **bootstrap** untuk menyusun halaman tersebut supaya lebih rapi. Lalu kita juga sudah menambahkan tombol / button **tambah data**, **edit**, **delete**, dan juga **logout**. Kemudian kita juga menambahkan fungsi pada kode javascriptnya untuk memunculkan dialog konfirmasi apabila tombol hapus di klik.
 
-Bila kita perhatikan pada button tambah data terdapat href="/user/tambahdata" yang artinya apabila tombol tersebut di klik, maka akan mengarah pada controller user kemudian memanggil fungsi tambahdata. Fungsi tambahdata akan kita buat juga nantinya.
+Bila kita perhatikan pada button tambah data terdapat **href="/user/tambahdata"** yang artinya apabila tombol tersebut di klik, maka akan mengarah pada controller user kemudian memanggil fungsi **tambahdata**. Fungsi **tambahdata** akan kita buat juga nantinya.
 
 Lalu dibagian button edit ada atribut href="/user/edit/<?= $row['user_id']; ?>" yang artinya ketikan button edit di klik akan mengarah ke controller user dan memanggil fungsi edit dengan mambawa parameter id sesuai dengan data yang dipilih.
 
@@ -69,15 +69,15 @@ Kemudian tambahkan satu fungsi lagi di M_user untuk melakukan update data.
 
 ![13](https://user-images.githubusercontent.com/62331636/87844356-ee0fb580-c8ee-11ea-8194-3be8f35ae6dd.jpg)
 
-### 9. Membuat fungsi tambah data di controller user
+### 9. Membuat fungsi tambah data di controller **user**
 Oke sekarang masuk ke dalam controller User kemudian tambahkan fungsi berikut.
 
 ![9](https://user-images.githubusercontent.com/62331636/87844760-2addab80-c8f3-11ea-96c0-214c0042b80c.jpg)
 
-Pada fungsi diatas kita arahkan dulu ke halaman view tambah data, kemudian apabila tombol save di klik, maka akan mengambil inputan dari form dan memanggil fungsi saveUser untuk menyimpan datanya ke database lalu di redirect lagi ke halaman user untuk menampilkan data tersebut.
+Pada fungsi diatas kita arahkan dulu ke halaman view tambah data, kemudian apabila tombol save di klik, maka akan mengambil inputan dari form dan memanggil fungsi **saveUser** untuk menyimpan datanya ke database lalu di redirect lagi ke halaman user untuk menampilkan data tersebut.
 
 ### 10. Membuat fungsi delete
-Masih di dalam controller, kita buat fungsi delete untuk menghapus data apabila tombol delete di klik pada halaman user yang tadi sudah kita arahkan ke method delete ini.
+Masih di dalam controller, kita buat fungsi **delete** untuk menghapus data apabila tombol delete di klik pada halaman user yang tadi sudah kita arahkan ke method delete ini.
 
 ![10](https://user-images.githubusercontent.com/62331636/87844761-2ca76f00-c8f3-11ea-8c7f-a293ec93d030.jpg)
 
@@ -127,6 +127,9 @@ Tampilan ketika data sudah berhasil di edit:
 
 
 ![19](https://user-images.githubusercontent.com/62331636/87844922-82304b80-c8f4-11ea-92bc-a7065c6046b0.png)
+
+## Penutup
+Sekian Tugas Saya mengenai CRUD dengan CI 4, **Wassalamualaikum warohmatullahi wabarakatuh**
 
 
 
