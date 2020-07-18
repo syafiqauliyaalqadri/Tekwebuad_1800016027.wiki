@@ -71,4 +71,34 @@ Kemudian tambahkan satu fungsi lagi di M_user untuk melakukan update data.
 ### 9. Membuat fungsi tambah data di controller user
 Oke sekarang masuk ke dalam controller User kemudian tambahkan fungsi berikut.
 
+![9](https://user-images.githubusercontent.com/62331636/87844760-2addab80-c8f3-11ea-96c0-214c0042b80c.jpg)
+
+Pada fungsi diatas kita arahkan dulu ke halaman view tambah data, kemudian apabila tombol save di klik, maka akan mengambil inputan dari form dan memanggil fungsi saveUser untuk menyimpan datanya ke database lalu di redirect lagi ke halaman user untuk menampilkan data tersebut.
+
+### 10. Membuat fungsi delete
+Masih di dalam controller, kita buat fungsi delete untuk menghapus data apabila tombol delete di klik pada halaman user yang tadi sudah kita arahkan ke method delete ini.
+
+![10](https://user-images.githubusercontent.com/62331636/87844761-2ca76f00-c8f3-11ea-8c7f-a293ec93d030.jpg)
+
+
+### 11. Membuat fungsi edit dan update data
+Kemudian kita buat fungsi lagi di dalam controller user untuk edit dan hapus data, tambahkan kode berikut.
+
+![11](https://user-images.githubusercontent.com/62331636/87844762-2d400580-c8f3-11ea-8f90-c62b9856bdf3.jpg)
+
+Ketika tombol edit di klik pada halaman user maka akan mengarah ke halaman edit user dengan membawa parameter id, kemudian setelah data di update akan redirect kembali ke halaman user untuk menampilkan data.
+
+### 12. Redirect dari login ke user
+Terakhir kita akan redirect ke halaman user apabila berhasil login. Pada artikel sebelumnya yang sudah kita buat yaitu tentang login form, kita hanya tinggal mengganti viewnya saja ketika login berhasil.
+
+![12](https://user-images.githubusercontent.com/62331636/87844763-2dd89c00-c8f3-11ea-8498-27e6e61bc168.jpg)
+
+Kita bisa menggunakan kode diatas untuk masuk ke halaman user apabila berhasil login.
+
+### 13. Hasil
+Berikut tampilan atau hasil akhir dari kodingan diatas.
+
+Login terlebih dahulu:
+
+
 
