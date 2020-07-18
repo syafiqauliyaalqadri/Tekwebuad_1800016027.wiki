@@ -119,7 +119,12 @@ Menampilkan dialog konfirmasi ketika tombol delete di klik untuk menghapus data:
 ![17](https://user-images.githubusercontent.com/62331636/87844920-80668800-c8f4-11ea-89dc-52bb417bfbcd.png)
 
 Menampilkan halaman edit data ketika tombol edit di klik dan melakukan edit data pada form:
+
 ![18](https://user-images.githubusercontent.com/62331636/87844921-8197b500-c8f4-11ea-9081-cab65828c122.png)
+
+Tampilan ketika data sudah berhasil di edit:
+
+
 ![19](https://user-images.githubusercontent.com/62331636/87844922-82304b80-c8f4-11ea-92bc-a7065c6046b0.png)
 
 
