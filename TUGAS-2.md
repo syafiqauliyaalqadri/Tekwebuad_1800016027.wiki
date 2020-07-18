@@ -1,6 +1,9 @@
 [21:23, 3/23/2020] +62 821-1442-4300: 1.
-#
-Simak materi tentang instalasi Angular
+# Langkah-langkah Instalasi Angular
+
+
+sebelum menginstall angular kita terlebih dahulu harus menginstal node js
+
 
 #
 Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
