@@ -22,8 +22,7 @@ Setelah selesai instalasinya pada cmd akan terlihat seperti berikut
 ![2](https://user-images.githubusercontent.com/62331636/87842899-a71bc300-c8e2-11ea-8d4d-f7e17e9c89cc.png)
 
 Kemudian kita akan membuat project angular dengan cara ketikan ng new namafolder seperti berikut
-
-![3](https://user-images.githubusercontent.com/62331636/87842920-ca467280-c8e2-11ea-99df-36ae8d55ff87.png)
+<img width="960" alt="77507514-d2573f80-6e25-11ea-8ef3-d9fffad80de5" src="https://user-images.githubusercontent.com/62331636/87843272-bd774e00-c8e5-11ea-9b82-a8c156e7e0d2.png">
 
 kemudian pilih stylesheet format yang akan digunakan lalu kita tunggu sampai proses instalasi selesai
 
