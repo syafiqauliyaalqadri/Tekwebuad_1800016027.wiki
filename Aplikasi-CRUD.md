@@ -100,5 +100,27 @@ Berikut tampilan atau hasil akhir dari kodingan diatas.
 
 Login terlebih dahulu:
 
+![13](https://user-images.githubusercontent.com/62331636/87844914-7c3a6a80-c8f4-11ea-965d-894786058508.png)
+
+Tampilan halaman user ketika berhasil login dan menampilkan data user:
+
+![14](https://user-images.githubusercontent.com/62331636/87844915-7e042e00-c8f4-11ea-9521-8a2f078ee92f.png)
+
+Ketika tombol tambah data di klik, akan mengarah ke halaman untuk menambah data user:
+
+![15](https://user-images.githubusercontent.com/62331636/87844917-7f355b00-c8f4-11ea-8a82-5bb4e87b6fa6.png)
+
+Kembali ke halaman user setelah tombol save di klik dan menampilkan data termasuk yang sudah ditambahkan:
+
+![16](https://user-images.githubusercontent.com/62331636/87844919-7fcdf180-c8f4-11ea-92c1-244d31954910.png)
+
+Menampilkan dialog konfirmasi ketika tombol delete di klik untuk menghapus data:
+
+![17](https://user-images.githubusercontent.com/62331636/87844920-80668800-c8f4-11ea-89dc-52bb417bfbcd.png)
+
+Menampilkan halaman edit data ketika tombol edit di klik dan melakukan edit data pada form:
+![18](https://user-images.githubusercontent.com/62331636/87844921-8197b500-c8f4-11ea-9081-cab65828c122.png)
+![19](https://user-images.githubusercontent.com/62331636/87844922-82304b80-c8f4-11ea-92bc-a7065c6046b0.png)
+
 
 
